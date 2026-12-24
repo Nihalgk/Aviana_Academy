@@ -26,7 +26,7 @@ export function Contact14() {
                                 Email
                             </h3>
                             <p className="mb-2">We respond within hours</p>
-                            <a className="underline" href="#">
+                            <a className="underline" href="mailto:info@avianaacademy.in">
                                 info@avianaacademy.in
                             </a>
                         </div>
@@ -39,13 +39,13 @@ export function Contact14() {
                             </h3>
                             <p className="mb-2">Call during business hours</p>
                             <div className="flex flex-col">
-                                <a className="underline" href="#">
+                                <a className="underline" href="tel:+919731532666">
                                     +91 9731532666
                                 </a>
-                                <a className="underline" href="#">
+                                <a className="underline" href="tel:+919741904555">
                                     +91 9741904555
                                 </a>
-                                <a className="underline" href="#">
+                                <a className="underline" href="tel:+919845739709">
                                     +91 9845739709
                                 </a>
                             </div>
