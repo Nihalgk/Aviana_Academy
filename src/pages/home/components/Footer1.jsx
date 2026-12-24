@@ -17,7 +17,10 @@ const useForm = () => {
     };
     const handleSubmit = (event) => {
         event.preventDefault();
-
+        if (!email.trim()) return;
+        const text = encodeURIComponent(`Hi Aviana Academy, I would like to subscribe for leadership insights and training updates. My email: ${email.trim()}`);
+        window.open(`https://wa.me/919845739709?text=${text}`, "_blank", "noopener,noreferrer");
+        setEmail("");
     };
     return {
         email,

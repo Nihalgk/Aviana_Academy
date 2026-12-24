@@ -16,10 +16,12 @@ import ExecutivePresenceBlog from './pages/blog/executive-presence';
 import PersonalBrandBlog from './pages/blog/personal-brand';
 
 import WhatsAppButton from './components/WhatsAppButton';
+import PageMeta from './components/PageMeta';
 
 function App() {
     return (
         <Router>
+            <PageMeta />
             <ScrollToTop />
             <WhatsAppButton />
             <Routes>

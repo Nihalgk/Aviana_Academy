@@ -3,6 +3,7 @@
 import { Button } from "@relume_io/relume-ui";
 import { AnimatePresence, motion } from "framer-motion";
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import { RxChevronRight } from "react-icons/rx";
 
 const useRelume = () => {
@@ -35,8 +36,8 @@ export function Layout423() {
                     <p className="md:text-md">What we deliver</p>
                 </div>
                 <div className="flex flex-col justify-between gap-6 md:gap-8 lg:flex-row">
-                    <a
-                        href="#"
+                    <Link
+                        to="/contact"
                         className="relative flex w-full flex-col overflow-hidden lg:h-full lg:w-1/2 lg:transition-all lg:duration-200 lg:hover:w-[70%]"
                         onMouseOver={hoverState.handleMouseEnter(0)}
                         onMouseLeave={hoverState.handleMouseLeave}
@@ -100,9 +101,9 @@ export function Layout423() {
                                 </motion.div>
                             </AnimatePresence>
                         </div>
-                    </a>
-                    <a
-                        href="#"
+                    </Link>
+                    <Link
+                        to="/contact"
                         className="relative flex w-full flex-col overflow-hidden lg:h-full lg:w-1/2 lg:transition-all lg:duration-200 lg:hover:w-[70%]"
                         onMouseOver={hoverState.handleMouseEnter(1)}
                         onMouseLeave={hoverState.handleMouseLeave}
@@ -166,9 +167,9 @@ export function Layout423() {
                                 </motion.div>
                             </AnimatePresence>
                         </div>
-                    </a>
-                    <a
-                        href="#"
+                    </Link>
+                    <Link
+                        to="/contact"
                         className="relative flex w-full flex-col overflow-hidden lg:h-full lg:w-1/2 lg:transition-all lg:duration-200 lg:hover:w-[70%]"
                         onMouseOver={hoverState.handleMouseEnter(2)}
                         onMouseLeave={hoverState.handleMouseLeave}
@@ -232,7 +233,7 @@ export function Layout423() {
                                 </motion.div>
                             </AnimatePresence>
                         </div>
-                    </a>
+                    </Link>
                 </div>
             </div>
         </section>

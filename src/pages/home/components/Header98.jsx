@@ -19,12 +19,27 @@ export const Header98 = (props) => {
                             {heading}
                         </h1>
                         <div className="md:text-md">{description}</div>
-                        <div className="mt-6 md:mt-8">
+                        <div className="mt-6 flex flex-wrap items-center gap-4 md:mt-8">
+                            <Link to="/contact">
+                                <Button title="Book a Call" variant="secondary">
+                                    Book a Call
+                                </Button>
+                            </Link>
                             <Link to="/our-services">
-                                <Button title="Explore More" variant="secondary">
+                                <Button
+                                    title="Explore More"
+                                    variant="secondary-alt"
+                                    className="border-white text-white hover:bg-white/10"
+                                >
                                     Explore More
                                 </Button>
                             </Link>
+                            <a
+                                href="tel:+919845739709"
+                                className="text-sm font-semibold underline underline-offset-4 hover:text-gray-300"
+                            >
+                                Call +91 98457 39709
+                            </a>
                         </div>
 
                     </div>

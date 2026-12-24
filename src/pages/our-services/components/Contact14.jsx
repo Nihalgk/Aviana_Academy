@@ -28,8 +28,8 @@ export function Contact14() {
                                 Email
                             </h3>
                             <p className="mb-2">Send us a message</p>
-                            <a className="underline" href="#">
-                                hello@aviana.com
+                            <a className="underline" href="mailto:info@avianaacademy.in">
+                                info@avianaacademy.in
                             </a>
                         </div>
                         <div>
@@ -40,8 +40,8 @@ export function Contact14() {
                                 Phone
                             </h3>
                             <p className="mb-2">Call us directly</p>
-                            <a className="underline" href="#">
-                                +1 (555) 000-0000
+                            <a className="underline" href="tel:+919845739709">
+                                +91 98457 39709
                             </a>
                         </div>
                         <div>
@@ -51,20 +51,33 @@ export function Contact14() {
                             <h3 className="mb-2 text-md font-bold leading-[1.4] md:text-xl">
                                 Office
                             </h3>
-                            <p className="mb-2">123 Sample St, Sydney NSW 2000 AU</p>
+                            <p className="mb-2">
+                                Unit No. 2201A, World Trade Centre, Brigade Gateway Campus, Malleswaram (W), Bengaluru – 560055
+                            </p>
                             <div className="mt-5 md:mt-6">
-                                <Button
-                                    title="Get directions"
-                                    variant="link"
-                                    size="link"
-                                    iconRight={<RxChevronRight />}
+                                <a
+                                    href="https://maps.google.com/?q=World+Trade+Centre+Brigade+Gateway+Bengaluru"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                 >
-                                    Get directions
-                                </Button>
+                                    <Button
+                                        title="Get directions"
+                                        variant="link"
+                                        size="link"
+                                        iconRight={<RxChevronRight />}
+                                    >
+                                        Get directions
+                                    </Button>
+                                </a>
                             </div>
                         </div>
                     </div>
-                    <a href="#" className="justify-self-end md:w-[321.6px] lg:w-auto">
+                    <a
+                        href="https://maps.google.com/?q=World+Trade+Centre+Brigade+Gateway+Bengaluru"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="justify-self-end md:w-[321.6px] lg:w-auto"
+                    >
                         <img
                             src="https://relume-assets.s3.us-east-1.amazonaws.com/placeholder-map-image.svg"
                             alt="Aviana Academy Professional Development"
