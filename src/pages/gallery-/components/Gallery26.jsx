@@ -24,7 +24,12 @@ const galleryItems = [
     { type: "image", src: "/images/Gallery/web8.jpeg", alt: "Aviana Gallery Image 12" },
     { type: "image", src: "/images/Gallery/web9.jpeg", alt: "Aviana Gallery Image 13" },
     { type: "image", src: "/images/Gallery/web10.jpeg", alt: "Aviana Gallery Image 14" },
-    { type: "image", src: "/images/Gallery/WhatsApp Image 2026-12-24 at 12.32.10 PM.jpeg", alt: "Aviana Gallery Image 15" },
+    {
+        type: "image",
+        src: "/images/Gallery/WhatsApp Image 2026-12-24 at 12.32.10 PM.jpeg",
+        alt: "Aviana Gallery Image 15",
+        imgClassName: "object-cover object-[50%_22%]",
+    },
     { type: "image", src: "/images/Gallery/WhatsApp Image 2026-12-24 at 12.32.25 PM.jpeg", alt: "Aviana Gallery Image 16" },
     { type: "image", src: "/images/Gallery/WhatsApp Image 2026-12-24 at 12.34.33 PM.jpeg", alt: "Aviana Gallery Image 17" },
     { type: "image", src: "/images/Gallery/WhatsApp Image 2026-12-24 at 12.35.21 PM.jpeg", alt: "Aviana Gallery Image 18" },
@@ -122,7 +127,7 @@ export function Gallery26() {
                                         <img
                                             src={item.src}
                                             alt={item.alt}
-                                            className="size-full object-cover"
+                                            className={`size-full ${item.imgClassName || "object-cover"}`}
                                         />
                                     )}
                                 </div>

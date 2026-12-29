@@ -5,7 +5,7 @@ const SITE_URL = "https://www.avianaacademy.in";
 
 const PAGE_META = {
     "/": {
-        title: "Aviana Academy | Premier Soft Skills & Corporate Training in Bangalore",
+        title: "Aviana Academy | Premium Soft Skills & Corporate Training in Bangalore",
         description:
             "Aviana Academy provides expert soft skills, corporate training, leadership development, executive presence, communication, and behavioural skills programs in Bangalore for organizations, institutions, and working professionals.",
     },
